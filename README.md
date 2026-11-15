@@ -1,39 +1,23 @@
-# Guitar-Chord-CNN
+# Guitar chord recognition
 
-An end to end deep learning pipeline that uses tensorflow for the sequential model and transforms raw audio files(.wav) into log- mel spectrograms
+An eight-class audio-classification experiment with STFT/log-mel features and a TensorFlow CNN. The executable training path is `train_evaluate.py`; the notebook is historical exploration.
 
----------------------------------------------------------------------------------------------
+```sh
+python train_evaluate.py --data data --output results/source_holdout_pitch_preserving --epochs 40
+```
 
-*PROJECT OVERVIEW*
+Requires TensorFlow (tested 2.21.0), NumPy and SciPy. It reads WAV sample rates, resamples to 16 kHz, averages stereo channels, pads/crops to three seconds and builds log-mel features. Training uses original recordings, without augmentation. Recording-source names are grouped across instruments; training, validation and test groups are disjoint. This is based on file naming, not verified performer identities.
 
-Classifying music is fundamentally different from classifying speech or environmental noise. This project involved recording/augmenting a custom dataset of 8 guitar chords, building a signal processing pipeline, and manually debugging severe gradient and architectural issues to achieve a stable, learning neural network.
+## Actual exploratory result
 
-Tech Stack--
-TensorFlow, Keras
-librosa, tensorflow signal for audio processing
-matplotlib, numpy for arrays and plotting 
+Seed 42: 192 training recordings, 32 validation recordings and 96 test recordings. Test source is `jo`; validation source is `isabel`. The best checkpoint was selected using validation loss, then evaluated on the held-out test source.
 
-16KB native sampling: to allow silicon models to scale to 16KHz to use tensorflow.io
-Log-Mel Spectrogram: For converting the waveform into 2D-heatmaps using STFT
-High Pass Filter: To remove the muddy strum of open chords like Em and Am
-Z-Score Normalisation: To prevent the ReLU layers from dying due to the high "negative" spectrogram numbers produced and center it around 0
+- Test accuracy: 68.75%
+- Test macro F1: 0.6791
+- Checkpoint reload reproduced predictions.
 
-Input=128*128 Spectrogram Resized Heatmaps
-3 Conv2D layers
-Usage of AdamOptimizer
+A previous global-pooling CNN scored 15.6% on the same split; the current CNN preserves frequency position with flattening. This was an exploratory architecture comparison after inspecting test results, so use a new held-out source for a confirmatory claim. It is not the historical notebook's claimed 75% result.
 
-Training Callbacks used:
-ReduceLROnPlateau: To scale down the learning rate in order to prevent overfitting condition and hitting a flat.
-EarlyStopping(10): To end the training if val_loss degrades for first 15 epochs and restores the weights
+See `results/source_holdout_pitch_preserving/metrics.json`, `split.json` and `confusion.png`. The saved `model.keras` is local and excluded from Git. No blanket accuracy or absence-of-overfitting claim is made.
 
-CHALLENGES FACED:
-The Dead Network: Caused due to 4 Dropout layers(each >=0.3) that almost vanished the training dataset
-Validation Explosion: Dropout placement before BatchNormalization that caused violent spikes in validation_loss
-
-RESULTS:
-model achieves highly stable -75% val_accuracy with zero overfitting
-
-FUTURE WORK:
-Usage of Chromagrams that use the 12 pitch classes to extract the pitch classes for a particular chord and instantly identify it, this can push the model beyond 90% accuracy
-
-_________________________________________________________________________________________________	     
+For notebook augmentation experiments, `split_recordings.py` keeps variants of the same original recording together; holding out recording sources remains preferable.

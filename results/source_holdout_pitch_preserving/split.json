@@ -1,0 +1,1608 @@
+{
+  "test": [
+    {
+      "file": "Am/Am_AcusticVince_JO_1.wav",
+      "source": "jo",
+      "sha256": "63d3d4d6b2e12b84a572ea8a54e762fd7bc1fee3e3f7b2ad481e47c3d15775ba"
+    },
+    {
+      "file": "Am/Am_AcusticVince_JO_2.wav",
+      "source": "jo",
+      "sha256": "3b84900c5b8b74942ef14f108d388e883b0095e8394111a93115c30dd435e6da"
+    },
+    {
+      "file": "Am/Am_AcusticVince_JO_3.wav",
+      "source": "jo",
+      "sha256": "da53c3d5b0b28b51179d63e709a3b66af1b18a9aee355245cfd328d08da79d51"
+    },
+    {
+      "file": "Am/Am_AcusticVince_JO_4.wav",
+      "source": "jo",
+      "sha256": "3ef8a71b1b2e30f6ed473f5b1c52be5508b81dfb71105670a76a07036e6c0877"
+    },
+    {
+      "file": "Am/Am_ClassicVince_JO_1.wav",
+      "source": "jo",
+      "sha256": "48d146de1c96103be6d66ca6fa44b6b604d40886a71a54f5fe2bef6e734d9d34"
+    },
+    {
+      "file": "Am/Am_ClassicVince_JO_2.wav",
+      "source": "jo",
+      "sha256": "b2532a33ff24b3b5b5087c8a35cacd469d9a3dd64c2988bdcddd82a4c69e68e1"
+    },
+    {
+      "file": "Am/Am_ClassicVince_JO_3.wav",
+      "source": "jo",
+      "sha256": "20a6abdc6e837d09e18be3dd2caa08322e651609481c997b0ed06a3d2da927f0"
+    },
+    {
+      "file": "Am/Am_ClassicVince_JO_4.wav",
+      "source": "jo",
+      "sha256": "2f251c3dd64951bf3c190f1d1bf295ecdba3ca6482c3276a53976354d7ae8a95"
+    },
+    {
+      "file": "Am/Am_Classic_Jo_1.wav",
+      "source": "jo",
+      "sha256": "d8ea2cf7983c6965fc7bdbd527b0f1a867c34b53fefee2066d672772e57422a6"
+    },
+    {
+      "file": "Am/Am_Classic_Jo_2.wav",
+      "source": "jo",
+      "sha256": "c066cef5aeb5b0d84850262cb5a10df45843651ff0d78a8b1e1587a26403c5fc"
+    },
+    {
+      "file": "Am/Am_Classic_Jo_3.wav",
+      "source": "jo",
+      "sha256": "b33a3abc2a26fb46159c9926e0a675cc53e18d6df25a1cc4c631861a6d35c4ce"
+    },
+    {
+      "file": "Am/Am_Classic_Jo_4.wav",
+      "source": "jo",
+      "sha256": "ffa14f377126ffb50cab8a826f0b87314429a55d64738aab35694af708c906bb"
+    },
+    {
+      "file": "Bb/Bb_AcusticVince_JO_1.wav",
+      "source": "jo",
+      "sha256": "1bdc80b02a385f9f135cd55114e0c3e32be892a29da8d519d67cd1818e0cd196"
+    },
+    {
+      "file": "Bb/Bb_AcusticVince_JO_2.wav",
+      "source": "jo",
+      "sha256": "85f6165208c9813109cb55138375c64bbbb17424c5d9f0724bc2b03eef0fd593"
+    },
+    {
+      "file": "Bb/Bb_AcusticVince_JO_3.wav",
+      "source": "jo",
+      "sha256": "88f8bb0c6a81b0a20409a75fd6cf36e77f33f64fb927b58a8ee4d62a32a3b35c"
+    },
+    {
+      "file": "Bb/Bb_AcusticVince_JO_4.wav",
+      "source": "jo",
+      "sha256": "72ab0da39bdd54a56defbac48ea48b4a89a563574e050acc834bfc80bf85832d"
+    },
+    {
+      "file": "Bb/Bb_ClassicVince_JO_1.wav",
+      "source": "jo",
+      "sha256": "9a1f1e80739dd700f25a1cb35fd8b1645c7f15ad25b689ea1dff78d272661980"
+    },
+    {
+      "file": "Bb/Bb_ClassicVince_JO_2.wav",
+      "source": "jo",
+      "sha256": "2706336e8bb99de5f8e27eb02f944ba8bf2c79f2aaf4ef8486cfcebc08390b46"
+    },
+    {
+      "file": "Bb/Bb_ClassicVince_JO_3.wav",
+      "source": "jo",
+      "sha256": "07eeac168d7d7595135e28f5ab5a973f3e30b53541f25f06a66f4c8c5f6d9477"
+    },
+    {
+      "file": "Bb/Bb_ClassicVince_JO_4.wav",
+      "source": "jo",
+      "sha256": "d01a64a5730d0dfb86ef20ce7e734f46815fe6203885143f7c2928e079be4d34"
+    },
+    {
+      "file": "Bb/Bb_Classic_Jo_1.wav",
+      "source": "jo",
+      "sha256": "31b9563b45823fad6204eb5d0bc16d32541fd429d524935928abfd0753602791"
+    },
+    {
+      "file": "Bb/Bb_Classic_Jo_2.wav",
+      "source": "jo",
+      "sha256": "1ce549f85adf530807d6990cc990de0e2f31f3c388f165b1275ab299d9cc4f5a"
+    },
+    {
+      "file": "Bb/Bb_Classic_Jo_3.wav",
+      "source": "jo",
+      "sha256": "553c1f77b58f4771d44773516c685e332aceda625603a3e41c9de77aa79587c4"
+    },
+    {
+      "file": "Bb/Bb_Classic_Jo_4.wav",
+      "source": "jo",
+      "sha256": "1da2fb7f3a57afe59a0b29a494af1773cb85641e09e0ad2f6c1d5572278018ba"
+    },
+    {
+      "file": "Bdim/Bdim_AcusticVince_JO_1.wav",
+      "source": "jo",
+      "sha256": "820f9d96dd2631cbb62c11ca94e8abf16a8d656def2eb71cdfa5a59d2fdfd408"
+    },
+    {
+      "file": "Bdim/Bdim_AcusticVince_JO_2.wav",
+      "source": "jo",
+      "sha256": "244f8d31ae6b0eab35943573ebfb3c64184801092b9832ca643d9f68577ba5a4"
+    },
+    {
+      "file": "Bdim/Bdim_AcusticVince_JO_3.wav",
+      "source": "jo",
+      "sha256": "c13c25c9e3b1ff9bbd55340dbaf52fc7577ac3b8a9eedd4faf7adc54a9ee8028"
+    },
+    {
+      "file": "Bdim/Bdim_AcusticVince_JO_4.wav",
+      "source": "jo",
+      "sha256": "2d28b706635d1a5f99cfa9a6decbc33cbb88ee016a1f805b7af2f7d76ecb0601"
+    },
+    {
+      "file": "Bdim/Bdim_ClassicVince_JO_1.wav",
+      "source": "jo",
+      "sha256": "589f96f766ac951af9e1ba37d33d9933adc39d44be53302e24dac2d94b71809f"
+    },
+    {
+      "file": "Bdim/Bdim_ClassicVince_JO_2.wav",
+      "source": "jo",
+      "sha256": "8b9116882e77d23930b653b73806d4d20fffcfc63b39898ee25d9a09a9aa46c2"
+    },
+    {
+      "file": "Bdim/Bdim_ClassicVince_JO_3.wav",
+      "source": "jo",
+      "sha256": "d2fc873f4284f86bc55026e75751a84c2d6b103c9a41fb7bf039760eaa8e2aab"
+    },
+    {
+      "file": "Bdim/Bdim_ClassicVince_JO_4.wav",
+      "source": "jo",
+      "sha256": "5d6bb8238dc47b90d276336058b9d6ce2eb1fae3f32f6e8bf4c2f06561bdbf86"
+    },
+    {
+      "file": "Bdim/Bdim_Classic_Jo_1.wav",
+      "source": "jo",
+      "sha256": "ea1a0c46b0e0cb99c6cb3272cc70bcb6999603ebfd6ed5ebcf58dd71eec7d2d0"
+    },
+    {
+      "file": "Bdim/Bdim_Classic_Jo_2.wav",
+      "source": "jo",
+      "sha256": "0bbd0460ed80aefaa8900cefa6ad3739d008ee4ec45aee94401f56ef0527de0f"
+    },
+    {
+      "file": "Bdim/Bdim_Classic_Jo_3.wav",
+      "source": "jo",
+      "sha256": "568f53b32d292cf4c56cbdb5ae46683f099fc2e9696193042828f74582996c7a"
+    },
+    {
+      "file": "Bdim/Bdim_Classic_Jo_4.wav",
+      "source": "jo",
+      "sha256": "d12f15909fafef6def280e0963781fa0e535822da667bad147c2f045fade80e8"
+    },
+    {
+      "file": "C/C_AcusticVince_JO_1.wav",
+      "source": "jo",
+      "sha256": "622c12106aa73771794ff5ba08609dc7a822a4451f33bf428fb4b19ede78952b"
+    },
+    {
+      "file": "C/C_AcusticVince_JO_2.wav",
+      "source": "jo",
+      "sha256": "fd8c5214bb95bbef7b672d13382bd75e3414f6641231ca4b7cd5eed1559d8124"
+    },
+    {
+      "file": "C/C_AcusticVince_JO_3.wav",
+      "source": "jo",
+      "sha256": "3a1e9122e105aba757a245d7861717449183ad1d39bc612aa08d48859ee69ec7"
+    },
+    {
+      "file": "C/C_AcusticVince_JO_4.wav",
+      "source": "jo",
+      "sha256": "e60da6670699756106265a8899048291c14422b24a32e53752c41b489b0a63f0"
+    },
+    {
+      "file": "C/C_ClassicVince_JO_1.wav",
+      "source": "jo",
+      "sha256": "6d400503df8341f5795d400fe1875e34763f80c1d8a257abe32f888b15f77b43"
+    },
+    {
+      "file": "C/C_ClassicVince_JO_2.wav",
+      "source": "jo",
+      "sha256": "bd14536a94ae9af905a2d4a3d522654beb9a0d4251679fdd2e683d13f36230a7"
+    },
+    {
+      "file": "C/C_ClassicVince_JO_3.wav",
+      "source": "jo",
+      "sha256": "daf25e6b992c2e9a41feb7fdf43ad6a3b684cba7d3a2779dabdc35d7615d2cd0"
+    },
+    {
+      "file": "C/C_ClassicVince_JO_4.wav",
+      "source": "jo",
+      "sha256": "789d9b93379949506592a805b4102d28e1d479abc9c5864c1c0606b8737857cd"
+    },
+    {
+      "file": "C/C_Classic_Jo_1.wav",
+      "source": "jo",
+      "sha256": "9f3acb37c76a935a1c34105605fca49f0a8f24ae22d1c8f65ed276303c2c00dd"
+    },
+    {
+      "file": "C/C_Classic_Jo_2.wav",
+      "source": "jo",
+      "sha256": "7f44a9c4f124f0cb2696ee8dad79531c57b9a5ecd2d6c934c14a8fe7af02ec43"
+    },
+    {
+      "file": "C/C_Classic_Jo_3.wav",
+      "source": "jo",
+      "sha256": "3911840968eea77b727316559d1c7e5c1d2ed45da6cbfe20a02eb61aeec28f6b"
+    },
+    {
+      "file": "C/C_Classic_Jo_4.wav",
+      "source": "jo",
+      "sha256": "b622afbfd4038ed64b8452318d23bca8ce45e0b8a4e4887e515fefe448d93ccb"
+    },
+    {
+      "file": "Dm/Dm_AcusticVince_JO_1.wav",
+      "source": "jo",
+      "sha256": "f1147de4e88d267daf546f94c77b00c4e9555deec63f9ef53cc049f959eb0be8"
+    },
+    {
+      "file": "Dm/Dm_AcusticVince_JO_2.wav",
+      "source": "jo",
+      "sha256": "f446505dc48450f1f7bfdb3a7334dae53725be09d961f057b1bc3099871b9c57"
+    },
+    {
+      "file": "Dm/Dm_AcusticVince_JO_3.wav",
+      "source": "jo",
+      "sha256": "f3f0c9d82d5058fb7d6585c4a5aa30a7936f8f710f7109dd68ff7f7b07e06906"
+    },
+    {
+      "file": "Dm/Dm_AcusticVince_JO_4.wav",
+      "source": "jo",
+      "sha256": "8116a130a9c42bf691907b99b0b7648d1484d7a2ed54849e97034f63e6021620"
+    },
+    {
+      "file": "Dm/Dm_ClassicVince_JO_1.wav",
+      "source": "jo",
+      "sha256": "3023d54dae299646353268ea490e0eb9919de34e3c67ab3f45ad91560790ae2f"
+    },
+    {
+      "file": "Dm/Dm_ClassicVince_JO_2.wav",
+      "source": "jo",
+      "sha256": "28e878eaad7735658f5de8d068c5ea3c2be53c6760cb5191cd14104f77945d3a"
+    },
+    {
+      "file": "Dm/Dm_ClassicVince_JO_3.wav",
+      "source": "jo",
+      "sha256": "f26359ee0bbca9bbd113c2ff7f7ce623dd1f2d7346caf5f5c77b9af246f3ae60"
+    },
+    {
+      "file": "Dm/Dm_ClassicVince_JO_4.wav",
+      "source": "jo",
+      "sha256": "1c07d7583905c37ad2c5570907c8115b90b49ac139888d3c89badb36f60a25d6"
+    },
+    {
+      "file": "Dm/Dm_Classic_Jo_1.wav",
+      "source": "jo",
+      "sha256": "48aa51bfe9266b91f14998dcf81046dd8a239b145174f7de2fd57facfd891c81"
+    },
+    {
+      "file": "Dm/Dm_Classic_Jo_2.wav",
+      "source": "jo",
+      "sha256": "5812b50e0c9887bb262b863ab600d2b450e2928596babdfbed8633af4de23998"
+    },
+    {
+      "file": "Dm/Dm_Classic_Jo_3.wav",
+      "source": "jo",
+      "sha256": "02ebd36fd62d8c202e0ee3d96830f7c6d614a7f85393e2d4b33df4556274a828"
+    },
+    {
+      "file": "Dm/Dm_Classic_Jo_4.wav",
+      "source": "jo",
+      "sha256": "5a49cf976c3d63aac629373e60f1292ab1baf26a4655226bd30cb661a7a8473d"
+    },
+    {
+      "file": "Em/Em_AcusticVince_JO_1.wav",
+      "source": "jo",
+      "sha256": "4e85baa905440ac09a5956e43e14e133c05e11acf6c4c9e16e80b95a0a50510c"
+    },
+    {
+      "file": "Em/Em_AcusticVince_JO_2.wav",
+      "source": "jo",
+      "sha256": "ddb868da0ffd7266b11268b81971d31d042e944d3575ab0f73fa190cd791e62e"
+    },
+    {
+      "file": "Em/Em_AcusticVince_JO_3.wav",
+      "source": "jo",
+      "sha256": "8b4285b112e7bffc483f14f060e1712873303a56eb40432edcbaeba5cd962880"
+    },
+    {
+      "file": "Em/Em_AcusticVince_JO_4.wav",
+      "source": "jo",
+      "sha256": "5b159e0d3d5ee3e0df6cbe7aea33cf5cb8f6103af2d2f7be776b1eac6fbcc031"
+    },
+    {
+      "file": "Em/Em_ClassicVince_JO_1.wav",
+      "source": "jo",
+      "sha256": "13006dd7fcbc07aa1667f4aabc4689434738e086c6f9c994bfbdb4beaa8e6758"
+    },
+    {
+      "file": "Em/Em_ClassicVince_JO_2.wav",
+      "source": "jo",
+      "sha256": "c1e473f1f8e137ed7bade52fa070594ac5ca05ff655814ec378fdd4b31436cb8"
+    },
+    {
+      "file": "Em/Em_ClassicVince_JO_3.wav",
+      "source": "jo",
+      "sha256": "bdd2ecf3091f2b379514e33caacb8e8c0bfbebf9ec2b5f6a36a0f97b535c9b02"
+    },
+    {
+      "file": "Em/Em_ClassicVince_JO_4.wav",
+      "source": "jo",
+      "sha256": "0d311e18440f2c11d569b06e4101640b920059d2ba129b41459a8d887b3e6ab4"
+    },
+    {
+      "file": "Em/Em_Classic_Jo_1.wav",
+      "source": "jo",
+      "sha256": "333786f9f7a94cbe44673e29fdf3b5cabfeb31df900266847830de14488c86ee"
+    },
+    {
+      "file": "Em/Em_Classic_Jo_2.wav",
+      "source": "jo",
+      "sha256": "86d5543be938558ba05d21983778b09636ba8460a7b91ccb838f2fa23dc6b7c4"
+    },
+    {
+      "file": "Em/Em_Classic_Jo_3.wav",
+      "source": "jo",
+      "sha256": "d25de4534deb90a02c581057b7a3078bdab432ce8377a90c2984a49cdfc2c531"
+    },
+    {
+      "file": "Em/Em_Classic_Jo_4.wav",
+      "source": "jo",
+      "sha256": "64395b79c1d6e36c0b3f159a993259ba70628ef30b9f8d6dd08a9c1c73c91e78"
+    },
+    {
+      "file": "F/F_AcusticVince_JO_1.wav",
+      "source": "jo",
+      "sha256": "1770e517cf1336a87245e1616554a1b550c24ced394578ab1ab310d52cfe426a"
+    },
+    {
+      "file": "F/F_AcusticVince_JO_2.wav",
+      "source": "jo",
+      "sha256": "2bfaaaadd47a2570441e12527c59b20d04081fd363f2137e3b3420cdbcebae86"
+    },
+    {
+      "file": "F/F_AcusticVince_JO_3.wav",
+      "source": "jo",
+      "sha256": "717ea04f4f942561ed59b1d9630df4e0e663472f811d63da7b8895829bdb7fb3"
+    },
+    {
+      "file": "F/F_AcusticVince_JO_4.wav",
+      "source": "jo",
+      "sha256": "af6a5a9d6281a81675313682da5ff4f4d6db458acb0758d9b0f13fbf6b708749"
+    },
+    {
+      "file": "F/F_ClassicVince_JO_1.wav",
+      "source": "jo",
+      "sha256": "cb34574398a52717f4a5890bc51049c1f55cad3fd49c7557bc45d34ae88ecdbf"
+    },
+    {
+      "file": "F/F_ClassicVince_JO_2.wav",
+      "source": "jo",
+      "sha256": "808c85e2925075f6240129fa953f5f3c53dd63a1fb1aa72de9ea541d04d4c73f"
+    },
+    {
+      "file": "F/F_ClassicVince_JO_3.wav",
+      "source": "jo",
+      "sha256": "784efb7a7f9d15b93c356654e6b4d69358c5ac5273df017d6c7c16f2ae2c24fa"
+    },
+    {
+      "file": "F/F_ClassicVince_JO_4.wav",
+      "source": "jo",
+      "sha256": "3d03bdb644c80ec4a4ac82f0b766538cb6f60c9cc1782f4bab4f305c78422c44"
+    },
+    {
+      "file": "F/F_Classic_Jo_1..wav",
+      "source": "jo",
+      "sha256": "054091db81b0ef8d3a8f7ce61b36a85e06a4308ef02455df7cbb4a89b27e34cb"
+    },
+    {
+      "file": "F/F_Classic_Jo_2.wav",
+      "source": "jo",
+      "sha256": "74731c131ee67f77776222ddb26878e144bb59db38ced38558b174d04ef22a12"
+    },
+    {
+      "file": "F/F_Classic_Jo_3.wav",
+      "source": "jo",
+      "sha256": "d1425993c754f098fc5f8953d727ae2a70b06dc392b117ec4cfbe6574c0e4e51"
+    },
+    {
+      "file": "F/F_Classic_Jo_4.wav",
+      "source": "jo",
+      "sha256": "4061dd3a14855d9cad515754f44abde5bfd3f9bac91f05fcd3dda66914270198"
+    },
+    {
+      "file": "G/G_AcusticVince_JO_1.wav",
+      "source": "jo",
+      "sha256": "8fef16c5ea8a215328f743b91f79e5864fc1b73e794c8bc577ce5a51fb35f804"
+    },
+    {
+      "file": "G/G_AcusticVince_JO_2.wav",
+      "source": "jo",
+      "sha256": "8e7aa99a473413e3a20c37310c3c06005a4efa54353d5c49cde982b46cb4e684"
+    },
+    {
+      "file": "G/G_AcusticVince_JO_3.wav",
+      "source": "jo",
+      "sha256": "978cff01a4fad74c324779d856413ba6f0a5dc8942c3407a6562239dfd61357d"
+    },
+    {
+      "file": "G/G_AcusticVince_JO_4.wav",
+      "source": "jo",
+      "sha256": "01fb943d7d3776b83351467deae624a29108b70aa3c2bd73fff28b4e7f413085"
+    },
+    {
+      "file": "G/G_ClassicVince_JO_1.wav",
+      "source": "jo",
+      "sha256": "50248b0d3db0ed69c2ba2529876ff778ca8ae1bd00fad579d4103b7d10126c91"
+    },
+    {
+      "file": "G/G_ClassicVince_JO_2.wav",
+      "source": "jo",
+      "sha256": "3fa415f7b22cc91cc254019f531c162a1865d45ad30cecb33cceb6ec5430115e"
+    },
+    {
+      "file": "G/G_ClassicVince_JO_3.wav",
+      "source": "jo",
+      "sha256": "e403e0ed539654948454f99c30f2b1425fa8002b2754801bea173b936859b0af"
+    },
+    {
+      "file": "G/G_ClassicVince_JO_4.wav",
+      "source": "jo",
+      "sha256": "8266436c6614cda99504460c5100105b86aff063efbc10bb84adef2bf8441ad2"
+    },
+    {
+      "file": "G/G_Classic_Jo_1.wav",
+      "source": "jo",
+      "sha256": "e2d298c2b25487af65f58648005389d3e315bc9a5f3f797d423d214375d664df"
+    },
+    {
+      "file": "G/G_Classic_Jo_2.wav",
+      "source": "jo",
+      "sha256": "313c96c7fe792373027bd428f1a69cde6716dab3837a5016641b3a6de193db92"
+    },
+    {
+      "file": "G/G_Classic_Jo_3.wav",
+      "source": "jo",
+      "sha256": "9c8cac93bf2e6924fcbaded9338557097876c7bf30ece04ad6caf113cd54c5dd"
+    },
+    {
+      "file": "G/G_Classic_Jo_4.wav",
+      "source": "jo",
+      "sha256": "6876286e9732df1fd4b4be2e8eb41cc7272b17d825180b413aba35e0bb4fe559"
+    }
+  ],
+  "validation": [
+    {
+      "file": "Am/Am_electric_Isabel_1.wav",
+      "source": "isabel",
+      "sha256": "6e134e0486f504571190b2b6a9a4cfbe37e5a4d83069177149a5484a1115026d"
+    },
+    {
+      "file": "Am/Am_electric_Isabel_2.wav",
+      "source": "isabel",
+      "sha256": "2838f15d2b504098bc2c86d639dc7fe869470b238922aa1ce509400f96caabee"
+    },
+    {
+      "file": "Am/Am_electric_Isabel_3.wav",
+      "source": "isabel",
+      "sha256": "73694038bd5ce89cfab8f55fe1fd8e2f7f751d62ed10b315bf8c243e1f173145"
+    },
+    {
+      "file": "Am/Am_electric_Isabel_4.wav",
+      "source": "isabel",
+      "sha256": "11f6a79655bf26d45929958228ad4fbb5715f19d8c3696e511dbe7efbe9f92db"
+    },
+    {
+      "file": "Bb/Bb_electric_Isabel_1.wav",
+      "source": "isabel",
+      "sha256": "98f42089861f375208cbd9b2cd5045728b45d485c64a9af854b9e32fba1009d8"
+    },
+    {
+      "file": "Bb/Bb_electric_Isabel_2.wav",
+      "source": "isabel",
+      "sha256": "51937d4de762c56dc97818aaa74aba0ec4a9a994efaf0e36059169fae431d277"
+    },
+    {
+      "file": "Bb/Bb_electric_Isabel_3.wav",
+      "source": "isabel",
+      "sha256": "83786f281994e606ca55f5266e86985a82074f3b7ac4fd89af4435c76bb93e05"
+    },
+    {
+      "file": "Bb/Bb_electric_Isabel_4.wav",
+      "source": "isabel",
+      "sha256": "bb76e42e3754d486fe35783c02ee47865916537c0e812a5028ccd9f824f7ef0e"
+    },
+    {
+      "file": "Bdim/Bdim_electric_Isabel_1.wav",
+      "source": "isabel",
+      "sha256": "fcadcace16adf27f37916cf8b0e28e87aa4d75963eb6cbf21ee5c2e3e2388f60"
+    },
+    {
+      "file": "Bdim/Bdim_electric_Isabel_2.wav",
+      "source": "isabel",
+      "sha256": "dd3d46a0d230d179138f557d96e11150c6a06c5fde7faf3cf1b4a1f6ca6d918b"
+    },
+    {
+      "file": "Bdim/Bdim_electric_Isabel_3.wav",
+      "source": "isabel",
+      "sha256": "dfeb88bc1688a1538fda1cd0ea56176dc5e4aac8f87c13083f7423ba733cf4d9"
+    },
+    {
+      "file": "Bdim/Bdim_electric_Isabel_4.wav",
+      "source": "isabel",
+      "sha256": "f41e3c21f790ac0d3bd035a788f6e2353a1a587739dd6607240b8e9020f71f63"
+    },
+    {
+      "file": "C/C_electric_Isabel_1.wav",
+      "source": "isabel",
+      "sha256": "0e10ae778c9c898b910ca1a8f2d3438f821ea05b2012b7505bbcd11cb5d3034a"
+    },
+    {
+      "file": "C/C_electric_Isabel_2.wav",
+      "source": "isabel",
+      "sha256": "ff217603d0936985d0188a31d1593fea99600bb2432fc632d724903a404e750d"
+    },
+    {
+      "file": "C/C_electric_Isabel_3.wav",
+      "source": "isabel",
+      "sha256": "8f8d0c7a66e650c89056fe266bbd62e5887b67ed3b4c2024dd8da0d66aac58d9"
+    },
+    {
+      "file": "C/C_electric_Isabel_4.wav",
+      "source": "isabel",
+      "sha256": "64c9ba94bc4b5c5f4708f4218c2ee38808049294b1dbdc88711eff2f14d09cd0"
+    },
+    {
+      "file": "Dm/Dm_electric_Isabel_1.wav",
+      "source": "isabel",
+      "sha256": "6958381a9d9d22f9ae0fd4ce4167a26a637b8a3cf770ca1eef5931e0eb9d6cb2"
+    },
+    {
+      "file": "Dm/Dm_electric_Isabel_2.wav",
+      "source": "isabel",
+      "sha256": "b03bab71dc6b953f9994dbb7d15d07b2df446bffca31c0e59803b3b953bad4eb"
+    },
+    {
+      "file": "Dm/Dm_electric_Isabel_3.wav",
+      "source": "isabel",
+      "sha256": "bf959a0ff74ac948db2f5feb8859400e579eebbcb6b39c31e8719d337dac9ca7"
+    },
+    {
+      "file": "Dm/Dm_electric_Isabel_4.wav",
+      "source": "isabel",
+      "sha256": "098dbcb3a115027775a3751239edf43c21f11c6ea867d178a25880830a35a5e1"
+    },
+    {
+      "file": "Em/Em_electric_Isabel_1.wav",
+      "source": "isabel",
+      "sha256": "ce122601882afc4101ff1cc9b3f91856879e1c7eac294c88e0e5b2b801ef2e5d"
+    },
+    {
+      "file": "Em/Em_electric_Isabel_2.wav",
+      "source": "isabel",
+      "sha256": "ebd409395d90a8d973f1fbc0075eadc4cfc9820fc2392b5e39318544fc71b5e7"
+    },
+    {
+      "file": "Em/Em_electric_Isabel_3.wav",
+      "source": "isabel",
+      "sha256": "7a6e7323d04cee80a2b4add5f5e937ef572af419149508fe067d655a49763a8b"
+    },
+    {
+      "file": "Em/Em_electric_Isabel_4.wav",
+      "source": "isabel",
+      "sha256": "4922310c844ad0252c45152ee7a6316d5652f4f8f520471cf3409d4ff7e53bf7"
+    },
+    {
+      "file": "F/F_electric_Isabel_1.wav",
+      "source": "isabel",
+      "sha256": "c83112d0a9cb23466ee34b5220e353ec38d2048d95a92a16f3f34cc0682ca280"
+    },
+    {
+      "file": "F/F_electric_Isabel_2.wav",
+      "source": "isabel",
+      "sha256": "0d8e7c1477161c068b33e39d643fd90774fd8e6e7e101b1d50bd447ea80498b7"
+    },
+    {
+      "file": "F/F_electric_Isabel_3.wav",
+      "source": "isabel",
+      "sha256": "ce868409488ef0e9eb30c80d8c4d05fa9714b9f061c8e01982ba5655bb4fb0fa"
+    },
+    {
+      "file": "F/F_electric_Isabel_4.wav",
+      "source": "isabel",
+      "sha256": "b7a38333e86b0feb833ace24a1498e11fca637d633ca4b38f44929b8c64c3fef"
+    },
+    {
+      "file": "G/G_electric_Isabel_1.wav",
+      "source": "isabel",
+      "sha256": "43d3d14d027b4fb8a18651001302be41ac59f9543900dc9ed151645e1e46d34c"
+    },
+    {
+      "file": "G/G_electric_Isabel_2.wav",
+      "source": "isabel",
+      "sha256": "c7af114451eb8787a3cf77fa196fafbde1ceb353445b1c5e8a1c3d84a5e3b151"
+    },
+    {
+      "file": "G/G_electric_Isabel_3.wav",
+      "source": "isabel",
+      "sha256": "71158e7f3a03f0bc7ba8824d7f199d507a569315ad40be938d287df6485fc97f"
+    },
+    {
+      "file": "G/G_electric_Isabel_4.wav",
+      "source": "isabel",
+      "sha256": "416d148c60b089a5dcf71c7f02cf86693977e1ce6260884eb3692e8a5363b59d"
+    }
+  ],
+  "train": [
+    {
+      "file": "Am/Am_AcousticGuitar_RodrigoMercador_1.wav",
+      "source": "rodrigomercador",
+      "sha256": "81c26a162d050d0b739102604146073dc18fc33fc87a14d9bb3498e0dcb72e83"
+    },
+    {
+      "file": "Am/Am_AcousticGuitar_RodrigoMercador_2.wav",
+      "source": "rodrigomercador",
+      "sha256": "6e1687dde3b3a69a6b36fae73b84c0f134af27a7018c68d0563db9c3b50bed5f"
+    },
+    {
+      "file": "Am/Am_AcousticGuitar_RodrigoMercador_3.wav",
+      "source": "rodrigomercador",
+      "sha256": "72caef14b2d8a8741ed751cbd4f4c40efd3d030afc8be5663b04b4b8c8d17cc9"
+    },
+    {
+      "file": "Am/Am_AcousticGuitar_RodrigoMercador_4.wav",
+      "source": "rodrigomercador",
+      "sha256": "2d972da87cd38db6be0e8ed7a644c5bc113f35fbb369befc74a11718997a635d"
+    },
+    {
+      "file": "Am/Am_Classic2_Carolina_1.wav",
+      "source": "carolina",
+      "sha256": "93e4090fc9c80b3172f1b3fbcf87c00bd978fdb4e6b81e369445dbdd0205930c"
+    },
+    {
+      "file": "Am/Am_Classic2_Carolina_2.wav",
+      "source": "carolina",
+      "sha256": "ac37d1b8ce70d3b15412345fdd93b34508267ccf1d930d88da3c29bc7bfd18d1"
+    },
+    {
+      "file": "Am/Am_Classic2_Carolina_3.wav",
+      "source": "carolina",
+      "sha256": "787f352d38d8420526abbd7f50b8ffa66682be5ffc2072c31eb2113e27de4450"
+    },
+    {
+      "file": "Am/Am_Classic2_Carolina_4.wav",
+      "source": "carolina",
+      "sha256": "c82f95a3584f9036a84d4fde235e08be2fe71369354aca63cfe36b552fb7a5ef"
+    },
+    {
+      "file": "Am/Am_Classic3_Carolina_1.wav",
+      "source": "carolina",
+      "sha256": "c0ccf20bd9733562e7afc891e667ca0647af57cc725ad0d29c31041e0baac743"
+    },
+    {
+      "file": "Am/Am_Classic3_Carolina_2.wav",
+      "source": "carolina",
+      "sha256": "c6e0dd42710895a0fdda7ec6aa7bf09b5e944a39a12976d50263ecb91ee9c5f7"
+    },
+    {
+      "file": "Am/Am_Classic3_Carolina_3.wav",
+      "source": "carolina",
+      "sha256": "646c623fdd975178c4303da1a764f7f06e0c7b4712dd35735eb5ae364727443a"
+    },
+    {
+      "file": "Am/Am_Classic3_Carolina_4.wav",
+      "source": "carolina",
+      "sha256": "b5ef7ada2c4ca6939a3e288b6a3a81cfaf63d8a928e5b02fa74685c8e1934644"
+    },
+    {
+      "file": "Am/Am_Electric1_LInda_1.wav",
+      "source": "linda",
+      "sha256": "14e8d99652f42b2b68257a8b86336f6d001e54b9973cad4d9f0d96a4fa5cdb90"
+    },
+    {
+      "file": "Am/Am_Electric1_LInda_2.wav",
+      "source": "linda",
+      "sha256": "33dca6ab6be5cf4800a4cb7de5eb06db184b2a40c539775cd076813a86d3627e"
+    },
+    {
+      "file": "Am/Am_Electric1_LInda_3.wav",
+      "source": "linda",
+      "sha256": "7d3a2e24afaa74dd9dab05bb0496eb2ae5af5ea1f52cc597054e83d316c72637"
+    },
+    {
+      "file": "Am/Am_Electric1_LInda_4.wav",
+      "source": "linda",
+      "sha256": "e730da11fd5c5460f0d53ab9b5c38ff21f5f1770d9495cfaac83c98df2d2daac"
+    },
+    {
+      "file": "Am/Am_Electric2_LInda_1.wav",
+      "source": "linda",
+      "sha256": "a4634653d9b100f4476e9ac95c2ac0a5e52ccbb0b7715cb6ccf53fcae4a2e780"
+    },
+    {
+      "file": "Am/Am_Electric2_LInda_2.wav",
+      "source": "linda",
+      "sha256": "9e369d8480271eb70d52ba5a6f2149eb41b7e18fa40b157c4ed6faee2f0063ad"
+    },
+    {
+      "file": "Am/Am_Electric2_LInda_3.wav",
+      "source": "linda",
+      "sha256": "104708c52e8eaf4d05e87a8c2dc6b4148ac9aca2f484373256a8e7b4cdb25d62"
+    },
+    {
+      "file": "Am/Am_Electric2_LInda_4.wav",
+      "source": "linda",
+      "sha256": "0d1c556a7a89c05cb3c2dee6f2ce00ccfd3f4a85551e248c2ec9ca936d9bde1a"
+    },
+    {
+      "file": "Am/Am_classical_AfonsoLemos_-01.wav",
+      "source": "afonsolemos",
+      "sha256": "dd859d3c7a8136d4b590d37a484bba9823ee78528b30ef112c75ab6b9d2ce03e"
+    },
+    {
+      "file": "Am/Am_classical_AfonsoLemos_-02.wav",
+      "source": "afonsolemos",
+      "sha256": "97bf66f950b7d2db556449d966369daef17ec5be420a40a2528cc3ce75a85918"
+    },
+    {
+      "file": "Am/Am_classical_AfonsoLemos_-03.wav",
+      "source": "afonsolemos",
+      "sha256": "36f7b089da1b7e01c4ea1a5b942facca55685fe6c1b803d536d3e610580a7d0c"
+    },
+    {
+      "file": "Am/Am_classical_AfonsoLemos_-04.wav",
+      "source": "afonsolemos",
+      "sha256": "816a91549e701cd9b19f3a2b4a35c97f35964045c99975e2049966f9fde1caa4"
+    },
+    {
+      "file": "Bb/Bb_AcousticGuitar_RodrigoMercador_1.wav",
+      "source": "rodrigomercador",
+      "sha256": "7f66045eaa5baeb7c8e5f76797af67d6d20111f7e41f998e20dc58393cb43a1c"
+    },
+    {
+      "file": "Bb/Bb_AcousticGuitar_RodrigoMercador_2.wav",
+      "source": "rodrigomercador",
+      "sha256": "d5e18b847cf2ecc0e40d79357dae20af46df3de5bea5c8a83beaf894c99a981b"
+    },
+    {
+      "file": "Bb/Bb_AcousticGuitar_RodrigoMercador_3.wav",
+      "source": "rodrigomercador",
+      "sha256": "83dfaf7c89805d7b1738c8d0fa98be451858b7b58e79e4d4d9091ede9ce2c5c5"
+    },
+    {
+      "file": "Bb/Bb_AcousticGuitar_RodrigoMercador_4.wav",
+      "source": "rodrigomercador",
+      "sha256": "7dbb05da975aaf2ae032f2badeb86ad4f9bdd43032382471e610d11af9fd5e6d"
+    },
+    {
+      "file": "Bb/Bb_Classic2_Carolina_1.wav",
+      "source": "carolina",
+      "sha256": "74b3dc98233de9f57b5179b966cdb9e7553d203002ccc8abb4b328dffcf39eb4"
+    },
+    {
+      "file": "Bb/Bb_Classic2_Carolina_2.wav",
+      "source": "carolina",
+      "sha256": "135884b5ba1160166f3d4709b80520e363b7a5cb0e7f715d0d8aa7f4de2eecb9"
+    },
+    {
+      "file": "Bb/Bb_Classic2_Carolina_3.wav",
+      "source": "carolina",
+      "sha256": "765edf4fadd9e544e84f6b5aec178371f017317ed5376709d24afe57fac4f197"
+    },
+    {
+      "file": "Bb/Bb_Classic2_Carolina_4.wav",
+      "source": "carolina",
+      "sha256": "a5d0abb0b920936f25217c1db1dd89f9e526dcb7b50ae78efe1b1053a90238b3"
+    },
+    {
+      "file": "Bb/Bb_Classic3_Carolina_1.wav",
+      "source": "carolina",
+      "sha256": "288a6125fc69527e63f99be51a027f8f790f7714159ff28d3d8a14dfe904f753"
+    },
+    {
+      "file": "Bb/Bb_Classic3_Carolina_2.wav",
+      "source": "carolina",
+      "sha256": "3f9c8485b26b26cc69b2814c7faac8889cc92c0fa65088021b2f91ebe392d371"
+    },
+    {
+      "file": "Bb/Bb_Classic3_Carolina_3.wav",
+      "source": "carolina",
+      "sha256": "947ee516dcf0ac1e2dc70e4558c90428025ec7908a3965f40c356aeebd72b960"
+    },
+    {
+      "file": "Bb/Bb_Classic3_Carolina_4.wav",
+      "source": "carolina",
+      "sha256": "45d734bbe27e2b5c339431d07b39b5ec676dc91ee4ab7d345c3c6a22ccfec5ee"
+    },
+    {
+      "file": "Bb/Bb_Electric1_LInda_1.wav",
+      "source": "linda",
+      "sha256": "6fdb94f6f1000a13a2de843902f9fd9fb53ba62df4bbb0956a4cdcd8e3b3947a"
+    },
+    {
+      "file": "Bb/Bb_Electric1_LInda_2.wav",
+      "source": "linda",
+      "sha256": "ada8d13e45ea52ccbe4ac1b971f4ef7d5434b12a64453620404cbb382cf2aa5f"
+    },
+    {
+      "file": "Bb/Bb_Electric1_LInda_3.wav",
+      "source": "linda",
+      "sha256": "2753550d540bb489b6d82b86c4debeb5f5bd7ce2fb1e2237304bba9ce259cac5"
+    },
+    {
+      "file": "Bb/Bb_Electric1_LInda_4.wav",
+      "source": "linda",
+      "sha256": "288d28a7f35ca5e9f9c44d4f2559f593f1a6ba79091013fcb3ca83e65e56d357"
+    },
+    {
+      "file": "Bb/Bb_Electric2_LInda_1.wav",
+      "source": "linda",
+      "sha256": "e2aa4c7d61966eb9775ffce1fc9f9f157179c7d9d414dd41664d6c10e6d9ebb0"
+    },
+    {
+      "file": "Bb/Bb_Electric2_LInda_2.wav",
+      "source": "linda",
+      "sha256": "eb0d9aac987be077ac72d92ad99770877576e680e5d14da6f64c50a934c3a1dd"
+    },
+    {
+      "file": "Bb/Bb_Electric2_LInda_3.wav",
+      "source": "linda",
+      "sha256": "ef0900c1dff5a6fa3ea3545a5ca8e736bff82d6b2c0a7e1a4d141786f819fab8"
+    },
+    {
+      "file": "Bb/Bb_Electric2_LInda_4.wav",
+      "source": "linda",
+      "sha256": "9de8de33e4d618c06538d75815fd3f545668cbc98b784196bdd08d2a8ff9e526"
+    },
+    {
+      "file": "Bb/Bb_classical_AfonsoLemos_-01.wav",
+      "source": "afonsolemos",
+      "sha256": "6532dccc3ec0513a93d17637585331b53a8c2fa3fdd000d7db0a969a8c81da8f"
+    },
+    {
+      "file": "Bb/Bb_classical_AfonsoLemos_-02.wav",
+      "source": "afonsolemos",
+      "sha256": "0d476573ec9825f004a60ab273049d115bd9d26e93cb65f20d65273ce99176b7"
+    },
+    {
+      "file": "Bb/Bb_classical_AfonsoLemos_-03.wav",
+      "source": "afonsolemos",
+      "sha256": "814a1744f0f6233b5858b5e1941df87fe3c90b485ba98fb245e21e5f54176b6c"
+    },
+    {
+      "file": "Bb/Bb_classical_AfonsoLemos_-04.wav",
+      "source": "afonsolemos",
+      "sha256": "335cfbeb39195826489764523f1c1645a0accaec41e7feff6d43e91d91ed933d"
+    },
+    {
+      "file": "Bdim/Bdim_AcousticGuitar_RodrigoMercador_1.wav",
+      "source": "rodrigomercador",
+      "sha256": "82f23bff3691485cf7c48f2d40dd4f339ea5b35963f9ac4febe00dd4772d8b15"
+    },
+    {
+      "file": "Bdim/Bdim_AcousticGuitar_RodrigoMercador_2.wav",
+      "source": "rodrigomercador",
+      "sha256": "5dc53ebd792db9d89637575bc505b1c523463473c05fca731469fdb1f322fa32"
+    },
+    {
+      "file": "Bdim/Bdim_AcousticGuitar_RodrigoMercador_3.wav",
+      "source": "rodrigomercador",
+      "sha256": "5def0395da367a30e440d8128b07a29399fd877aa09f189acfb00b4183b8e749"
+    },
+    {
+      "file": "Bdim/Bdim_AcousticGuitar_RodrigoMercador_4.wav",
+      "source": "rodrigomercador",
+      "sha256": "f082109b9268d7c14773d3ae6d477cc0c99abfbf75ebe6b87595f434d531ba70"
+    },
+    {
+      "file": "Bdim/Bdim_Classic2_Carolina_1.wav",
+      "source": "carolina",
+      "sha256": "356a6874f81b0fa1cd4c2afc2607360998edbe384f7a0f65d958c590d9dfb1aa"
+    },
+    {
+      "file": "Bdim/Bdim_Classic2_Carolina_2.wav",
+      "source": "carolina",
+      "sha256": "2d694f480b9eefe172600e730c96e9d7586750d09b896bed516005524a30917f"
+    },
+    {
+      "file": "Bdim/Bdim_Classic2_Carolina_3.wav",
+      "source": "carolina",
+      "sha256": "92aafccde30c721ae354acde31d68addd74ea442d773a23ec2ce67339630b231"
+    },
+    {
+      "file": "Bdim/Bdim_Classic2_Carolina_4.wav",
+      "source": "carolina",
+      "sha256": "c1cad032f0bc027db6b2cdd70c405281a92d96016df2a16154d8e0f37afaf506"
+    },
+    {
+      "file": "Bdim/Bdim_Classic3_Carolina_1.wav",
+      "source": "carolina",
+      "sha256": "1c7181e0b81a82c249209a221cff6e7ad34636165fefb62ce038285ba7d6d7b9"
+    },
+    {
+      "file": "Bdim/Bdim_Classic3_Carolina_2.wav",
+      "source": "carolina",
+      "sha256": "386cf5f314f59ee4bad9b68dd678ef2aa96a4fcb37bb3f71cb819faea07d0c0b"
+    },
+    {
+      "file": "Bdim/Bdim_Classic3_Carolina_3.wav",
+      "source": "carolina",
+      "sha256": "cebbe617b7657942f89ed487287a4c1a29db8226552d07b9bb1593a134dc7f76"
+    },
+    {
+      "file": "Bdim/Bdim_Classic3_Carolina_4.wav",
+      "source": "carolina",
+      "sha256": "a045a4fab81267a0ad6e3c3a8adb3273a064a00ad4d47c5d27b5f7597c7e313c"
+    },
+    {
+      "file": "Bdim/Bdim_Electric1_LInda_1.wav",
+      "source": "linda",
+      "sha256": "23e2dbda807d28c2ea4cbe5e9c014759a500e11718558cfa6957e9db5947bf67"
+    },
+    {
+      "file": "Bdim/Bdim_Electric1_LInda_2.wav",
+      "source": "linda",
+      "sha256": "99756bf23c318433365bab63424cc67645216c4eae363ea67b8db868a7b6a2c4"
+    },
+    {
+      "file": "Bdim/Bdim_Electric1_LInda_3.wav",
+      "source": "linda",
+      "sha256": "7c08bedb30dc200eb2e5813efd80a6cfdfdeb7c9f9100b0967420cd516f0d5db"
+    },
+    {
+      "file": "Bdim/Bdim_Electric1_LInda_4.wav",
+      "source": "linda",
+      "sha256": "991813fe07bd0ceede438163dd2c98fe912742d0bb6267bc47d802b97ec970a4"
+    },
+    {
+      "file": "Bdim/Bdim_Electric2_LInda_1.wav",
+      "source": "linda",
+      "sha256": "a3c399587bd19790aea638f25b4234afadd177dec726128d550f6b593c64c498"
+    },
+    {
+      "file": "Bdim/Bdim_Electric2_LInda_2.wav",
+      "source": "linda",
+      "sha256": "2942bd91bbb38d66e6f477bb140033d5ca3242faa6811a00e3a5e11237f89399"
+    },
+    {
+      "file": "Bdim/Bdim_Electric2_LInda_3.wav",
+      "source": "linda",
+      "sha256": "fb5758ba8afac742daacf050e18ab068af6ce8166e2382cc62071e8133ff6356"
+    },
+    {
+      "file": "Bdim/Bdim_Electric2_LInda_4.wav",
+      "source": "linda",
+      "sha256": "bbd821bf2454e923938319eda2b5d4d0c8b90c03271f8c9cd4b59052d59b7af5"
+    },
+    {
+      "file": "Bdim/Bdim_classical_AfonsoLemos_-01.wav",
+      "source": "afonsolemos",
+      "sha256": "8ce5c78924f731f0697d85192e4d8356005c361072ef9b522b4b7dfd63832252"
+    },
+    {
+      "file": "Bdim/Bdim_classical_AfonsoLemos_-02.wav",
+      "source": "afonsolemos",
+      "sha256": "b971c525802dd35211cc5390b6359db138af7d1f0ea957b090519c38b64a88a4"
+    },
+    {
+      "file": "Bdim/Bdim_classical_AfonsoLemos_-03.wav",
+      "source": "afonsolemos",
+      "sha256": "ff62606ecc81aeac12b03e8b5f78b3dd2288dfd16cc5dbec36a00412772ff22f"
+    },
+    {
+      "file": "Bdim/Bdim_classical_AfonsoLemos_-04.wav",
+      "source": "afonsolemos",
+      "sha256": "82bb879a8f4c41d0054407ffb634d4d42cc457dcbabe08879aa5c4d3f1018680"
+    },
+    {
+      "file": "C/C_AcousticGuitar_RodrigoMercador_1.wav",
+      "source": "rodrigomercador",
+      "sha256": "34873f24a8c4225f7546cf36275a33946e468c4a8b529a250c7d0d80764991c7"
+    },
+    {
+      "file": "C/C_AcousticGuitar_RodrigoMercador_2.wav",
+      "source": "rodrigomercador",
+      "sha256": "c1283c3c1cad9b015b225b79f8af84ba512b374655ee24c5583f01da5f2c2a4f"
+    },
+    {
+      "file": "C/C_AcousticGuitar_RodrigoMercador_3.wav",
+      "source": "rodrigomercador",
+      "sha256": "7ed9453bcaa7a9087b191a15309cfdc2df51384cc255bea9943085c3c229fe79"
+    },
+    {
+      "file": "C/C_AcousticGuitar_RodrigoMercador_4.wav",
+      "source": "rodrigomercador",
+      "sha256": "576d1083a0c3fd713f5bd97499b4036eb7639929f51a4a8d6e3c7067ec553a76"
+    },
+    {
+      "file": "C/C_Classic2_Carolina_1.wav",
+      "source": "carolina",
+      "sha256": "3091a3412213e5b9df56b170fdbf5061ead98264cb0f87b700500ec0eaf233cc"
+    },
+    {
+      "file": "C/C_Classic2_Carolina_2.wav",
+      "source": "carolina",
+      "sha256": "f68e5d72e7270ce40ddc41149aa5ee7a4a04004d25907c743f470893d77228a6"
+    },
+    {
+      "file": "C/C_Classic2_Carolina_3.wav",
+      "source": "carolina",
+      "sha256": "c78a3f7a13d40a0345bf4ca9a86720c00811135abe7297396b2bcf1868b564f8"
+    },
+    {
+      "file": "C/C_Classic2_Carolina_4.wav",
+      "source": "carolina",
+      "sha256": "4feab3a01adecf0e6c753361604e0cffc8270c582e6ebc5f5d209e37f13ccb31"
+    },
+    {
+      "file": "C/C_Classic3_Carolina_1.wav",
+      "source": "carolina",
+      "sha256": "31d720b012debfae6ecfb7042dd7052fc18668617ee71cc0ecf142651d4dbcdf"
+    },
+    {
+      "file": "C/C_Classic3_Carolina_2.wav",
+      "source": "carolina",
+      "sha256": "53dd75252cfde7e2eaa885f0787995ad6ac098daa753236e4ab6b9ca859fbb54"
+    },
+    {
+      "file": "C/C_Classic3_Carolina_3.wav",
+      "source": "carolina",
+      "sha256": "e0a7c3d8a213d501894888d3fb4eca4c68faf639b88fd553948abd0a76c57398"
+    },
+    {
+      "file": "C/C_Classic3_Carolina_4.wav",
+      "source": "carolina",
+      "sha256": "adc65406b4f1c5b12e2a4af35735ae03a614fded173944a030f88c691669c6a4"
+    },
+    {
+      "file": "C/C_Electric1_LInda_1.wav",
+      "source": "linda",
+      "sha256": "455ffd2bcccc7baef26c7708285c4e4be8604ea02330a6af2deb1c6002cf3346"
+    },
+    {
+      "file": "C/C_Electric1_LInda_2.wav",
+      "source": "linda",
+      "sha256": "645f36ff1bd7c4c3e96c2ae770da629914c7ec7511ca4c97e33c6e89f5fe0146"
+    },
+    {
+      "file": "C/C_Electric1_LInda_3.wav",
+      "source": "linda",
+      "sha256": "673efffd0eb5ef54969146dd12c4b65365c2c79d438c82601ce79e08fb75530d"
+    },
+    {
+      "file": "C/C_Electric1_LInda_4.wav",
+      "source": "linda",
+      "sha256": "1fca3fdfd851b543fd903a271912f1199cf0d7a4f23fcd07ff8e4b41e3a3210a"
+    },
+    {
+      "file": "C/C_Electric2_LInda_1.wav",
+      "source": "linda",
+      "sha256": "9d512a9c74e74ef8419c677919c3350e3e55abcf264591df43576a8a7ae6c115"
+    },
+    {
+      "file": "C/C_Electric2_LInda_2.wav",
+      "source": "linda",
+      "sha256": "755d41ce2c9bc9969b28fb3658e93b94c75ea1b18e63b9b7ddc187854beb4726"
+    },
+    {
+      "file": "C/C_Electric2_LInda_3.wav",
+      "source": "linda",
+      "sha256": "96fff00cc7116d1f64fd3437afed0334e9c9f23081d1226c75043946093569b6"
+    },
+    {
+      "file": "C/C_Electric2_LInda_4.wav",
+      "source": "linda",
+      "sha256": "99eb6ffdc9e91cb5f7a5e7b82bb47b80b10f5ef79a5e848ac83eb6ee6680a547"
+    },
+    {
+      "file": "C/C_classical_AfonsoLemos_-01.wav",
+      "source": "afonsolemos",
+      "sha256": "d47759b82a102cce056f8c8cdcef3dd5ec42b188aaf943b5f2776faaec4db33c"
+    },
+    {
+      "file": "C/C_classical_AfonsoLemos_-02.wav",
+      "source": "afonsolemos",
+      "sha256": "177f97d4d43f7a9d2a8fa30b5d5d85225ab03da619d1fe7d855faff99b002276"
+    },
+    {
+      "file": "C/C_classical_AfonsoLemos_-03.wav",
+      "source": "afonsolemos",
+      "sha256": "51f6eb3e24bb7f602e8b298c2628378eb5e6befb45c9ec7d467e8ea0909299c9"
+    },
+    {
+      "file": "C/C_classical_AfonsoLemos_-04.wav",
+      "source": "afonsolemos",
+      "sha256": "32ac8335c284c1ed511f30917a78c7a76a0076df905dcae3842579dc61d51f8e"
+    },
+    {
+      "file": "Dm/Dm_AcousticGuitar_RodrigoMercador_1.wav",
+      "source": "rodrigomercador",
+      "sha256": "895d2bca3ae9da8ca2f5d9de78a6fb8c6dcdb77310636a9796d8b8515c430f46"
+    },
+    {
+      "file": "Dm/Dm_AcousticGuitar_RodrigoMercador_2.wav",
+      "source": "rodrigomercador",
+      "sha256": "db113cd4bafb45aca570a54cb5d6ea91a30e8596a61f32e5963dceb1e0466a49"
+    },
+    {
+      "file": "Dm/Dm_AcousticGuitar_RodrigoMercador_3.wav",
+      "source": "rodrigomercador",
+      "sha256": "03043bcae00063a2c94f9325ef1930d7facb70a82a9f24727309c61a3d762aa8"
+    },
+    {
+      "file": "Dm/Dm_AcousticGuitar_RodrigoMercador_4.wav",
+      "source": "rodrigomercador",
+      "sha256": "f26d41918e8c2d48e60ceac68c40f5c7ae0094ddd7342d9e10f6b460ef944819"
+    },
+    {
+      "file": "Dm/Dm_Classic2_Carolina_1.wav",
+      "source": "carolina",
+      "sha256": "6d85760b161fbdd4b971d6745c00466558a5fa0e7aea8643f1e6b7ff961cfdac"
+    },
+    {
+      "file": "Dm/Dm_Classic2_Carolina_2.wav",
+      "source": "carolina",
+      "sha256": "790feeb1f1b37df9f7071fa75e6465b166d55f0e288c7f24d35e2b257f6227fb"
+    },
+    {
+      "file": "Dm/Dm_Classic2_Carolina_3.wav",
+      "source": "carolina",
+      "sha256": "acb86f4c9ba7be85495930198cd6ae552429d4f91ead4e3ea1f4b332548c70e1"
+    },
+    {
+      "file": "Dm/Dm_Classic2_Carolina_4.wav",
+      "source": "carolina",
+      "sha256": "c37c0fe33dc1ce194b05cf053a4110e276dc9c4792d57dcdd6ebbf541b24d4d8"
+    },
+    {
+      "file": "Dm/Dm_Classic3_Carolina_1.wav",
+      "source": "carolina",
+      "sha256": "615cc7b2733a1855d1c87b68a7487ddcdb7dd90d10ad996723809916b35a6501"
+    },
+    {
+      "file": "Dm/Dm_Classic3_Carolina_2.wav",
+      "source": "carolina",
+      "sha256": "3ee19c187a8b2ec44e7b17d2b6240a5b209d41b2ab6643570b8ea799cd561d51"
+    },
+    {
+      "file": "Dm/Dm_Classic3_Carolina_3.wav",
+      "source": "carolina",
+      "sha256": "4899f633035a0b0bf6ba579c8d86ac177b0aacca709835a098a734c48e42def0"
+    },
+    {
+      "file": "Dm/Dm_Classic3_Carolina_4.wav",
+      "source": "carolina",
+      "sha256": "a9e7df8354b92774b5687d23c2728f23ad833668700d6d990c5e21e99b9069a4"
+    },
+    {
+      "file": "Dm/Dm_Electric1_LInda_1.wav",
+      "source": "linda",
+      "sha256": "34bb8d3e397d842eb2c5253de0674a7d2603a94ea505cc5946aa9bd994fe921d"
+    },
+    {
+      "file": "Dm/Dm_Electric1_LInda_2.wav",
+      "source": "linda",
+      "sha256": "390cbaa1b052b01afaeaa91dc2b2a096d47ae408a04d80a8d97bdfceedbfd369"
+    },
+    {
+      "file": "Dm/Dm_Electric1_LInda_3.wav",
+      "source": "linda",
+      "sha256": "86c431c7569fd1c77db3c6ace6dbf13de7797379e1ae8978fe550215f783f1b3"
+    },
+    {
+      "file": "Dm/Dm_Electric1_LInda_4.wav",
+      "source": "linda",
+      "sha256": "4b0a0290b8966ff76f517cb27341f17c6676f468d535c9d7d03c581b832bea4b"
+    },
+    {
+      "file": "Dm/Dm_Electric2_LInda_1.wav",
+      "source": "linda",
+      "sha256": "11bbbce07c283f62114d299aaf01fa525358a9f187276dddb1b2865a3124f85b"
+    },
+    {
+      "file": "Dm/Dm_Electric2_LInda_2.wav",
+      "source": "linda",
+      "sha256": "8ffb60f7bc58bc1f4c7a24daeb0c67c9d5dbae5731c3598fb302b431d4ab740f"
+    },
+    {
+      "file": "Dm/Dm_Electric2_LInda_3.wav",
+      "source": "linda",
+      "sha256": "25644ec3e1c1bd6e3d717ad48f3e41bb18e774ee2144e4903a40be7a2be8a1e0"
+    },
+    {
+      "file": "Dm/Dm_Electric2_LInda_4.wav",
+      "source": "linda",
+      "sha256": "03f9258eba9de81e87aabe2ecf1042024ae5dead15ffd85b41da7898a97fb9fc"
+    },
+    {
+      "file": "Dm/Dm_classical_AfonsoLemos_-01.wav",
+      "source": "afonsolemos",
+      "sha256": "a5744c497241c29f88c167e05a6b8e5a77319a4ffbe1dd8e6e12b252649af7f3"
+    },
+    {
+      "file": "Dm/Dm_classical_AfonsoLemos_-02.wav",
+      "source": "afonsolemos",
+      "sha256": "5f858f30b458e11142aff111cebaaa056b435f0e8f4f0836c592af1966b08b8d"
+    },
+    {
+      "file": "Dm/Dm_classical_AfonsoLemos_-03.wav",
+      "source": "afonsolemos",
+      "sha256": "1daa04db95fb7d1b745203ba27cee94ff595152a4299752c9e488ee6af5bdb26"
+    },
+    {
+      "file": "Dm/Dm_classical_AfonsoLemos_-04.wav",
+      "source": "afonsolemos",
+      "sha256": "10eef4d4ef716302eebc5c3b893f0fabcc7e5faebbf7c8796e50bffc05568dd8"
+    },
+    {
+      "file": "Em/Em_AcousticGuitar_RodrigoMercador_1.wav",
+      "source": "rodrigomercador",
+      "sha256": "a65d393383e3d3e396d11d1bde21c45281bd7c85daa6421270a9c54c7588fd35"
+    },
+    {
+      "file": "Em/Em_AcousticGuitar_RodrigoMercador_2.wav",
+      "source": "rodrigomercador",
+      "sha256": "5ab74824cfb4976c48bfd7ff8502905557795c97a64b4560d428acdee985998e"
+    },
+    {
+      "file": "Em/Em_AcousticGuitar_RodrigoMercador_3.wav",
+      "source": "rodrigomercador",
+      "sha256": "e506d273670ed84280ffb3b0852944d93567b754da49646ed035b22d182e7054"
+    },
+    {
+      "file": "Em/Em_AcousticGuitar_RodrigoMercador_4.wav",
+      "source": "rodrigomercador",
+      "sha256": "3186c2e394148ac802236a9d985f5133c874f34c4ca7dec7fb363f08cc54f434"
+    },
+    {
+      "file": "Em/Em_Classic2_Carolina_1.wav",
+      "source": "carolina",
+      "sha256": "5722316f5e18ccb5aee7726006a3d9c481f921016686f2f2e17108e73266b6b4"
+    },
+    {
+      "file": "Em/Em_Classic2_Carolina_2.wav",
+      "source": "carolina",
+      "sha256": "43901611984fd74d381d8bcec9667e78e9b76c362b2c4bf226c9736b1a79fc35"
+    },
+    {
+      "file": "Em/Em_Classic2_Carolina_3.wav",
+      "source": "carolina",
+      "sha256": "28f89413d9c14c4d78265e68a3bc907bc6113679691fe046a2d2e5bdf0695b00"
+    },
+    {
+      "file": "Em/Em_Classic2_Carolina_4.wav",
+      "source": "carolina",
+      "sha256": "dbd34ff3df0e333e98707928b9f99b92771c1ee45ff7b6c70ac769fabb7906f7"
+    },
+    {
+      "file": "Em/Em_Classic3_Carolina_1.wav",
+      "source": "carolina",
+      "sha256": "09dee8077ef5094f9a1845253eec613b36e88ee48cde63e37d1896de3331c8f1"
+    },
+    {
+      "file": "Em/Em_Classic3_Carolina_2.wav",
+      "source": "carolina",
+      "sha256": "2ed059818a7d13892988e0cc002b1c14b1b61dc16577778bde730083ef449e58"
+    },
+    {
+      "file": "Em/Em_Classic3_Carolina_3.wav",
+      "source": "carolina",
+      "sha256": "75bea5dcb9d4afa911d2cf4b448b2e5a3e0de446f93f8ceb55f47c80149a93d2"
+    },
+    {
+      "file": "Em/Em_Classic3_Carolina_4.wav",
+      "source": "carolina",
+      "sha256": "0ca25a29b639f437c199663fa804e2b77e243d9477c1dc7a857e6a2cc13ab223"
+    },
+    {
+      "file": "Em/Em_Electric1_LInda_1.wav",
+      "source": "linda",
+      "sha256": "4a9742768d0f28ae4a1044279df28f17fbc52192f0f796347f4eb09091420f9c"
+    },
+    {
+      "file": "Em/Em_Electric1_LInda_2.wav",
+      "source": "linda",
+      "sha256": "44406695699c2be37aa81577001bd5675da4e32108ba50e29c8e9be747e88802"
+    },
+    {
+      "file": "Em/Em_Electric1_LInda_3.wav",
+      "source": "linda",
+      "sha256": "b041a77f6fabc5c258e052e80876b9e4c7628d9c84e36b1e486cb5f9d5b17414"
+    },
+    {
+      "file": "Em/Em_Electric1_LInda_4.wav",
+      "source": "linda",
+      "sha256": "2bc64befc4d50b5750aeabf815cc921a4b9960838bcceb42ea4eb9ca0894a591"
+    },
+    {
+      "file": "Em/Em_Electric2_LInda_1..wav",
+      "source": "linda",
+      "sha256": "74af4cce875bd2b7298f46c852cfda2714daa44e01b9b88a2854240fe4348b64"
+    },
+    {
+      "file": "Em/Em_Electric2_LInda_2.wav",
+      "source": "linda",
+      "sha256": "14824f608eea5451f486ee50197cbe5678a67c4de6694d1fa622a28b1d43c555"
+    },
+    {
+      "file": "Em/Em_Electric2_LInda_3.wav",
+      "source": "linda",
+      "sha256": "faad2af6050230e432f20121b301d32dca19d1e4bc332c484265101ed5570fe2"
+    },
+    {
+      "file": "Em/Em_Electric2_LInda_4..wav",
+      "source": "linda",
+      "sha256": "5464f117c2d105e1074e41359a3ee15d6de7f55bbc454aff352a3147693e03bf"
+    },
+    {
+      "file": "Em/Em_classical_AfonsoLemos_01.wav",
+      "source": "afonsolemos",
+      "sha256": "6325ad4d70a280f3f18dae12962d3d2fc9e3d2db0d2f8d73bdc55a647121c775"
+    },
+    {
+      "file": "Em/Em_classical_AfonsoLemos_02.wav",
+      "source": "afonsolemos",
+      "sha256": "5dbffaf91092de26e3f883196e585d4bff6c2178cf3519a75b356c0b04695bce"
+    },
+    {
+      "file": "Em/Em_classical_AfonsoLemos_03.wav",
+      "source": "afonsolemos",
+      "sha256": "35cee2c91cfd740b6dead69db0529ff4d9f28081d067f27678b9e034ccc547be"
+    },
+    {
+      "file": "Em/Em_classical_AfonsoLemos_04.wav",
+      "source": "afonsolemos",
+      "sha256": "8376e447e5906fb53a1d59f72a05fb1320c91b6afe8456d59f2f3a7696af8c9d"
+    },
+    {
+      "file": "F/F_AcousticGuitar_RodrigoMercador_1.wav",
+      "source": "rodrigomercador",
+      "sha256": "6d4d3e498fd80cc374ebf422a71d3b517e8b56daf539f1c7f50749ac744497a5"
+    },
+    {
+      "file": "F/F_AcousticGuitar_RodrigoMercador_2.wav",
+      "source": "rodrigomercador",
+      "sha256": "35103df8a3e5b321b36af73e7895375a58f2a76db5e8d97728df67ced7f8b08a"
+    },
+    {
+      "file": "F/F_AcousticGuitar_RodrigoMercador_3.wav",
+      "source": "rodrigomercador",
+      "sha256": "d35ec6f91ca451834c05da8b42ea34885773836ce7fb3d53adeedccfb0715a98"
+    },
+    {
+      "file": "F/F_AcousticGuitar_RodrigoMercador_4.wav",
+      "source": "rodrigomercador",
+      "sha256": "1d3eb7f8ccebca2f69369d8b148273419a32b4ea0d3e5f136525d91da60e10ca"
+    },
+    {
+      "file": "F/F_Classic2_Carolina_1.wav",
+      "source": "carolina",
+      "sha256": "90429b32efab34af482e10979244853a6de3e17b0100cd9b26484aa09c63d94a"
+    },
+    {
+      "file": "F/F_Classic2_Carolina_2.wav",
+      "source": "carolina",
+      "sha256": "296872d183da52c56d0b1c4a47a5fd4272de7cffb6394d043999da355dbd4ce2"
+    },
+    {
+      "file": "F/F_Classic2_Carolina_3.wav",
+      "source": "carolina",
+      "sha256": "15533576a6792f97095878c602e996f634e213eee85e8efc2b7a35c778c3a737"
+    },
+    {
+      "file": "F/F_Classic2_Carolina_4.wav",
+      "source": "carolina",
+      "sha256": "9a9390a60a75d047f71ef05d2a797a752fd062d8480af43653301054377399ef"
+    },
+    {
+      "file": "F/F_Classic3_Carolina_1.wav",
+      "source": "carolina",
+      "sha256": "00c6a80e33d64d07949c37fa504de328f3bb6262950eeb12f2e31875dcb97b72"
+    },
+    {
+      "file": "F/F_Classic3_Carolina_2.wav",
+      "source": "carolina",
+      "sha256": "d029a81608ec7a65ea45310e9a5879a74f19dab03f203984822ec60db58e8dde"
+    },
+    {
+      "file": "F/F_Classic3_Carolina_3.wav",
+      "source": "carolina",
+      "sha256": "45c353ff4267fb66690178ca837922735981cd68419624013a79dcc82ec58f57"
+    },
+    {
+      "file": "F/F_Classic3_Carolina_4.wav",
+      "source": "carolina",
+      "sha256": "1553f939c49690c11de246c8ccfde473bad8d7066bb66bf4d01aafdac646b0b9"
+    },
+    {
+      "file": "F/F_Electric1_LInda_1.wav",
+      "source": "linda",
+      "sha256": "9f00c86a669aa65cfe7757570b2d951ab8245fcf2f4ab0988df92b28fd5d1541"
+    },
+    {
+      "file": "F/F_Electric1_LInda_2.wav",
+      "source": "linda",
+      "sha256": "fe3908de8911fe2a477d7b94da21ed06b89a316ca77f71f7e9db206385e447b2"
+    },
+    {
+      "file": "F/F_Electric1_LInda_3.wav",
+      "source": "linda",
+      "sha256": "7524d2a027811d9c0ca0e6a5f3f99892eeee6b44c17ed7468d10b6f373e1e102"
+    },
+    {
+      "file": "F/F_Electric1_LInda_4.wav",
+      "source": "linda",
+      "sha256": "985175440e65b41e1072277e733a3fb35e1651b3229d2935c8db7211b5cebd77"
+    },
+    {
+      "file": "F/F_Electric2_LInda_1.wav",
+      "source": "linda",
+      "sha256": "5a38eb9b1c56683a0908bda4344400a7b5a635222754b14288c1dc2c6535b037"
+    },
+    {
+      "file": "F/F_Electric2_LInda_2.wav",
+      "source": "linda",
+      "sha256": "d7930f355bea05b821d283b1d8af3660585929e79775baa347ec80a16b18401a"
+    },
+    {
+      "file": "F/F_Electric2_LInda_3.wav",
+      "source": "linda",
+      "sha256": "d786ee9eea402dec21af74b7b132cc7bcda5af7a4dbd16edc7124708b4963b59"
+    },
+    {
+      "file": "F/F_Electric2_LInda_4.wav",
+      "source": "linda",
+      "sha256": "c90cf2d7068bd4b24b2460216a3a32d3bf823245c30126da059716471d198b35"
+    },
+    {
+      "file": "F/F_classical_AfonsoLemos_-01.wav",
+      "source": "afonsolemos",
+      "sha256": "30e35381f4383c6fab3e082da4ef4bf2c91aec2b187f941dbb82d25ea8dedc0a"
+    },
+    {
+      "file": "F/F_classical_AfonsoLemos_-02.wav",
+      "source": "afonsolemos",
+      "sha256": "888b6dcf54a08ee7604e7a69cec973c483010328889d53ca3cd955ecf7969184"
+    },
+    {
+      "file": "F/F_classical_AfonsoLemos_-03.wav",
+      "source": "afonsolemos",
+      "sha256": "cab11c19a09c4402ea9db6d90ffd1a81ea6f9118b48448c4b3dd7a0d6636fc9b"
+    },
+    {
+      "file": "F/F_classical_AfonsoLemos_-04.wav",
+      "source": "afonsolemos",
+      "sha256": "3696cb9a2fe2bb35265feb2454bab64e16142f20f38da94681c21e816ce890da"
+    },
+    {
+      "file": "G/G_AcousticGuitar_RodrigoMercador_1.wav",
+      "source": "rodrigomercador",
+      "sha256": "5fed6402ef83729b8fc4a205733b962a89440d995b43d47e523aaaaeb7fd24b9"
+    },
+    {
+      "file": "G/G_AcousticGuitar_RodrigoMercador_2.wav",
+      "source": "rodrigomercador",
+      "sha256": "9fefb03b36dceec0f8306a957d1af9b7e80ad4145ee909e319fac1f0da76b0c5"
+    },
+    {
+      "file": "G/G_AcousticGuitar_RodrigoMercador_3.wav",
+      "source": "rodrigomercador",
+      "sha256": "e843bdb5f344f9d06eaa6fdcf76eaab3ffc20b7ea3637eeb358ef71bf357626b"
+    },
+    {
+      "file": "G/G_AcousticGuitar_RodrigoMercador_4.wav",
+      "source": "rodrigomercador",
+      "sha256": "657fdc7d9e119cc7b39a8622e955027d44474ae912c73f3a9cbebcca97a919d4"
+    },
+    {
+      "file": "G/G_Classic2_Carolina_1.wav",
+      "source": "carolina",
+      "sha256": "d7a27e8ef2a86214e35cbea2eeab2bd7228b268ed5c8103a29d8aa19c2afb050"
+    },
+    {
+      "file": "G/G_Classic2_Carolina_2.wav",
+      "source": "carolina",
+      "sha256": "d3c588385318638c8a53387dec87da9cac87e86ff09a8c212939557d8b04d29f"
+    },
+    {
+      "file": "G/G_Classic2_Carolina_3.wav",
+      "source": "carolina",
+      "sha256": "61310b7c3529bb53e5fdc44f908fd61c3319af643741c6d41a19365776ae39be"
+    },
+    {
+      "file": "G/G_Classic2_Carolina_4.wav",
+      "source": "carolina",
+      "sha256": "596199532cf5742aedb4bfc78b04ecfc2ed390eb487cf16ab811c4e8a7008329"
+    },
+    {
+      "file": "G/G_Classic3_Carolina_1.wav",
+      "source": "carolina",
+      "sha256": "1921a050283ef42d6019838debe616b7aeb0ebbe9c27169a4087e7e5cc236e23"
+    },
+    {
+      "file": "G/G_Classic3_Carolina_2.wav",
+      "source": "carolina",
+      "sha256": "2c724621f9f4fa450c58c94f171a61eadf82b1941302c793908c06c3869def02"
+    },
+    {
+      "file": "G/G_Classic3_Carolina_3.wav",
+      "source": "carolina",
+      "sha256": "656335d6f28f931e9039efc3f465c23fefa57fc94a8a2f06a773bb688f32ceed"
+    },
+    {
+      "file": "G/G_Classic3_Carolina_4.wav",
+      "source": "carolina",
+      "sha256": "a20b553f404a18b926fe5053c9cfb7bb74358131b70482725573e7f90851031f"
+    },
+    {
+      "file": "G/G_Electric1_LInda_1.wav",
+      "source": "linda",
+      "sha256": "47cbbf504ef966b10c7f4b3da9709b822fd352af35cd0e26dcd5b747fed498ea"
+    },
+    {
+      "file": "G/G_Electric1_LInda_2.wav",
+      "source": "linda",
+      "sha256": "fd7f061df021659a8b999d28ea8fbc1666979ef5bfd5da13fd2ab9a0dacd2ee9"
+    },
+    {
+      "file": "G/G_Electric1_LInda_3.wav",
+      "source": "linda",
+      "sha256": "5c9d49fc033ddc326f292e69eac399af39d1551c84ffbc6d87ec46498ac646ff"
+    },
+    {
+      "file": "G/G_Electric1_LInda_4.wav",
+      "source": "linda",
+      "sha256": "8af90c184946dca7b2b742862bc2e2270b2cc8eb32445adf440b15036aa51e6b"
+    },
+    {
+      "file": "G/G_Electric2_LInda_1.wav",
+      "source": "linda",
+      "sha256": "7fedc11b215d7a8347e3c0a42f19db57878aa6d5ca86c831ed3707eeb4fe65ec"
+    },
+    {
+      "file": "G/G_Electric2_LInda_2.wav",
+      "source": "linda",
+      "sha256": "bbcbfdc13d82d70a9a57a154efda3cc8a5a05069d17874a85b14debe145a7691"
+    },
+    {
+      "file": "G/G_Electric2_LInda_3.wav",
+      "source": "linda",
+      "sha256": "baef8783baae1aded4a39d78cba6f938ed4bb74a80db87344266ca8e6ede6c6a"
+    },
+    {
+      "file": "G/G_Electric2_LInda_4.wav",
+      "source": "linda",
+      "sha256": "31076bb7df6902daf37a604c97f695ff03471487cabf0b0156e7db2e95b8ca6e"
+    },
+    {
+      "file": "G/G_classical_AfonsoLemos_-01.wav",
+      "source": "afonsolemos",
+      "sha256": "245f52679d7c30d40bc6d61e4a9f17292d5e00d3bfddc24e5aefc429b11f3aa6"
+    },
+    {
+      "file": "G/G_classical_AfonsoLemos_-02.wav",
+      "source": "afonsolemos",
+      "sha256": "0253be899c552211ac7e2fce3871a167ce837c221e478a030d72567c7cda4cb6"
+    },
+    {
+      "file": "G/G_classical_AfonsoLemos_-03.wav",
+      "source": "afonsolemos",
+      "sha256": "422219d6727f7409575dc91147c7bd681cdea46444138bfb0f605d1c303f1dd8"
+    },
+    {
+      "file": "G/G_classical_AfonsoLemos_-04.wav",
+      "source": "afonsolemos",
+      "sha256": "68520abd05968ab7795c0155d116cd7ce10f0f401692bae5ca6b4a95606090d4"
+    }
+  ]
+}

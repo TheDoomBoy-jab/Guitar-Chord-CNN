@@ -1,0 +1,302 @@
+{
+  "seed": 42,
+  "epochs": 30,
+  "labels": [
+    "Am",
+    "Bb",
+    "Bdim",
+    "C",
+    "Dm",
+    "Em",
+    "F",
+    "G"
+  ],
+  "groups": {
+    "test": [
+      "jo"
+    ],
+    "validation": [
+      "isabel"
+    ],
+    "train": [
+      "rodrigomercador",
+      "linda",
+      "carolina",
+      "afonsolemos"
+    ]
+  },
+  "counts": {
+    "test": 96,
+    "validation": 32,
+    "train": 192
+  },
+  "test_accuracy": 0.15625,
+  "test_macro_f1": 0.10505160968496988,
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      4,
+      8,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      10,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      7,
+      0,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      9,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      3,
+      7,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      6,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      5,
+      0,
+      1,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      9,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "training_loss": 2.084846556186676,
+      "validation_loss": 2.0805459022521973,
+      "validation_accuracy": 0.125
+    },
+    {
+      "epoch": 2,
+      "training_loss": 2.086859881877899,
+      "validation_loss": 2.0800840854644775,
+      "validation_accuracy": 0.125
+    },
+    {
+      "epoch": 3,
+      "training_loss": 2.0847128033638,
+      "validation_loss": 2.079939842224121,
+      "validation_accuracy": 0.1875
+    },
+    {
+      "epoch": 4,
+      "training_loss": 2.0834686756134033,
+      "validation_loss": 2.079622745513916,
+      "validation_accuracy": 0.0625
+    },
+    {
+      "epoch": 5,
+      "training_loss": 2.0825910369555154,
+      "validation_loss": 2.079453468322754,
+      "validation_accuracy": 0.125
+    },
+    {
+      "epoch": 6,
+      "training_loss": 2.0821875731150308,
+      "validation_loss": 2.0794928073883057,
+      "validation_accuracy": 0.125
+    },
+    {
+      "epoch": 7,
+      "training_loss": 2.0817991495132446,
+      "validation_loss": 2.079374074935913,
+      "validation_accuracy": 0.0625
+    },
+    {
+      "epoch": 8,
+      "training_loss": 2.081532061100006,
+      "validation_loss": 2.079562187194824,
+      "validation_accuracy": 0.125
+    },
+    {
+      "epoch": 9,
+      "training_loss": 2.081501305103302,
+      "validation_loss": 2.0790650844573975,
+      "validation_accuracy": 0.125
+    },
+    {
+      "epoch": 10,
+      "training_loss": 2.0813555121421814,
+      "validation_loss": 2.0790255069732666,
+      "validation_accuracy": 0.1875
+    },
+    {
+      "epoch": 11,
+      "training_loss": 2.0810336470603943,
+      "validation_loss": 2.078880786895752,
+      "validation_accuracy": 0.09375
+    },
+    {
+      "epoch": 12,
+      "training_loss": 2.0807568430900574,
+      "validation_loss": 2.079232692718506,
+      "validation_accuracy": 0.125
+    },
+    {
+      "epoch": 13,
+      "training_loss": 2.0805976192156472,
+      "validation_loss": 2.078598976135254,
+      "validation_accuracy": 0.125
+    },
+    {
+      "epoch": 14,
+      "training_loss": 2.080479164918264,
+      "validation_loss": 2.078629970550537,
+      "validation_accuracy": 0.125
+    },
+    {
+      "epoch": 15,
+      "training_loss": 2.0802422364552817,
+      "validation_loss": 2.0787463188171387,
+      "validation_accuracy": 0.09375
+    },
+    {
+      "epoch": 16,
+      "training_loss": 2.0801106492678323,
+      "validation_loss": 2.07794451713562,
+      "validation_accuracy": 0.125
+    },
+    {
+      "epoch": 17,
+      "training_loss": 2.0799823999404907,
+      "validation_loss": 2.078559398651123,
+      "validation_accuracy": 0.09375
+    },
+    {
+      "epoch": 18,
+      "training_loss": 2.0799028674761453,
+      "validation_loss": 2.077948570251465,
+      "validation_accuracy": 0.1875
+    },
+    {
+      "epoch": 19,
+      "training_loss": 2.07970400651296,
+      "validation_loss": 2.0766594409942627,
+      "validation_accuracy": 0.15625
+    },
+    {
+      "epoch": 20,
+      "training_loss": 2.079561630884806,
+      "validation_loss": 2.076291799545288,
+      "validation_accuracy": 0.15625
+    },
+    {
+      "epoch": 21,
+      "training_loss": 2.079363385836283,
+      "validation_loss": 2.0767979621887207,
+      "validation_accuracy": 0.21875
+    },
+    {
+      "epoch": 22,
+      "training_loss": 2.079199035962423,
+      "validation_loss": 2.0767741203308105,
+      "validation_accuracy": 0.09375
+    },
+    {
+      "epoch": 23,
+      "training_loss": 2.078979750474294,
+      "validation_loss": 2.0763511657714844,
+      "validation_accuracy": 0.0625
+    },
+    {
+      "epoch": 24,
+      "training_loss": 2.0788497726122537,
+      "validation_loss": 2.075892686843872,
+      "validation_accuracy": 0.15625
+    },
+    {
+      "epoch": 25,
+      "training_loss": 2.078703820705414,
+      "validation_loss": 2.0752854347229004,
+      "validation_accuracy": 0.1875
+    },
+    {
+      "epoch": 26,
+      "training_loss": 2.0784614086151123,
+      "validation_loss": 2.075312614440918,
+      "validation_accuracy": 0.15625
+    },
+    {
+      "epoch": 27,
+      "training_loss": 2.0781970024108887,
+      "validation_loss": 2.0751760005950928,
+      "validation_accuracy": 0.125
+    },
+    {
+      "epoch": 28,
+      "training_loss": 2.077979624271393,
+      "validation_loss": 2.0741631984710693,
+      "validation_accuracy": 0.1875
+    },
+    {
+      "epoch": 29,
+      "training_loss": 2.077725072701772,
+      "validation_loss": 2.073432445526123,
+      "validation_accuracy": 0.125
+    },
+    {
+      "epoch": 30,
+      "training_loss": 2.077497402826945,
+      "validation_loss": 2.073092460632324,
+      "validation_accuracy": 0.09375
+    }
+  ],
+  "seconds": 12.915082125007757,
+  "checkpoint_reload_verified": true,
+  "note": "Source-disjoint evaluation of this dataset; no augmentation used, compact CNN differs from historical notebook"
+}
