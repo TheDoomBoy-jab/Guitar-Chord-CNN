@@ -1,0 +1,110 @@
+{
+  "protocol": "leave-one-source-out over development sources; test source not read",
+  "samples": 224,
+  "accuracy": 0.9642857142857143,
+  "macro_f1": 0.9645157717526138,
+  "confusion_matrix": [
+    [
+      24,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      28,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      28,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      27,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      26,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      27,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      28,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      28
+    ]
+  ],
+  "accuracy_by_source": {
+    "afonsolemos": 1.0,
+    "carolina": 0.984375,
+    "isabel": 1.0,
+    "linda": 0.890625,
+    "rodrigomercador": 1.0
+  },
+  "template_baseline_accuracy": 0.9598214285714286,
+  "labels": [
+    "Am",
+    "Bb",
+    "Bdim",
+    "C",
+    "Dm",
+    "Em",
+    "F",
+    "G"
+  ],
+  "steps": 700,
+  "seeds": 3,
+  "tensorflow": "2.22.0",
+  "seconds": 687.4
+}
