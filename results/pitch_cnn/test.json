@@ -1,0 +1,135 @@
+{
+  "protocol": "fit on all development sources with settings fixed by cross-validation",
+  "test_source": "jo",
+  "development_sources": [
+    "afonsolemos",
+    "carolina",
+    "isabel",
+    "linda",
+    "rodrigomercador"
+  ],
+  "development_samples": 224,
+  "samples": 96,
+  "accuracy": 0.9479166666666666,
+  "macro_f1": 0.9480134932533733,
+  "confusion_matrix": [
+    [
+      8,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      12,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      11,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      12,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      12,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      12,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12
+    ]
+  ],
+  "template_baseline_accuracy": 0.9375,
+  "errors": [
+    {
+      "file": "Am/Am_ClassicVince_JO_1.wav",
+      "predicted": "Em"
+    },
+    {
+      "file": "Am/Am_ClassicVince_JO_2.wav",
+      "predicted": "Em"
+    },
+    {
+      "file": "Am/Am_ClassicVince_JO_3.wav",
+      "predicted": "Em"
+    },
+    {
+      "file": "Am/Am_ClassicVince_JO_4.wav",
+      "predicted": "Em"
+    },
+    {
+      "file": "Bdim/Bdim_AcusticVince_JO_4.wav",
+      "predicted": "Em"
+    }
+  ],
+  "checkpoint_reload_verified": true,
+  "labels": [
+    "Am",
+    "Bb",
+    "Bdim",
+    "C",
+    "Dm",
+    "Em",
+    "F",
+    "G"
+  ],
+  "steps": 700,
+  "seeds": 3,
+  "tensorflow": "2.22.0",
+  "seconds": 140.9
+}
